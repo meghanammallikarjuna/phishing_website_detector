@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PhishShield</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>PhishShield</h1>
+    <form action="/check" method="post">
+      <input type="text" name="url" placeholder="Enter URL here" required>
+      <button type="submit">Check</button>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Result — PhishShield</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>PhishShield</h1>
+
+    <p><strong>URL:</strong> {{ url }}</p>
+
+    {% if result == "Phishing" %}
+      <p class="result danger">🔴 {{ result }}</p>
+    {% elif result == "Legitimate" %}
+      <p class="result safe">🟢 {{ result }}</p>
+    {% else %}
+      <p class="result warn">⚠ {{ result }}</p>
+    {% endif %}
+
+    {% if probability is not none %}
+      <p>Phishing Probability: {{ probability }}%</p>
+    {% endif %}
+
+    <a href="/" class="btn">🔙 Check another</a>
+  </div>
+</body>
+</html>
