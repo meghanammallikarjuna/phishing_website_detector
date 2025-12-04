@@ -1,31 +1,60 @@
 body {
-    background: #eef3ff;
+    background: #121721;
     margin: 0;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     text-align: center;
+    color: #dfe6ff;
 }
 
 .container {
-    width: 450px;
-    margin: 60px auto;
-    background: white;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 0 18px rgba(0,0,0,0.2);
+    width: 480px;
+    margin: 80px auto;
+    background: #1c2333;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
 }
 
-input { width: 90%; padding: 14px; margin: 12px 0; font-size: 16px; }
+h1 {
+    color: #4ca3ff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: #aeb6cf;
+}
+
+.legit { color: #4cd137; }
+.phish { color: #e84118; }
+
+input {
+    width: 90%;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+    background: #2a3143;
+    color: white;
+}
+
 button, .btn {
-    padding: 12px 24px;
+    padding: 12px 25px;
     font-size: 16px;
     border: none;
-    background: #3949ab;
+    background: #3a7afe;
     color: white;
     border-radius: 7px;
     cursor: pointer;
+    margin-top: 10px;
 }
-button:hover, .btn:hover { background: #283593; }
 
-.result.safe { color: green; font-size: 22px; }
-.result.danger { color: red; font-size: 22px; }
-.result.warn { color: orange; font-size: 22px; }
+button:hover, .btn:hover {
+    background: #2a5ed9;
+}
+
+.result.safe { color: #4cd137; font-size: 24px; }
+.result.danger { color: #e84118; font-size: 24px; }
+.result.warn { color: #fbc531; font-size: 24px; }

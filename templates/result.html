@@ -5,17 +5,20 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
+
   <div class="container">
-    <h1>PhishShield</h1>
+    <h1>PhishShield Result</h1>
 
     <p><strong>URL:</strong> {{ url }}</p>
 
     {% if result == "Phishing" %}
-      <p class="result danger">🔴 {{ result }}</p>
+        <p class="result danger">🔴 Phishing</p>
+
     {% elif result == "Legitimate" %}
-      <p class="result safe">🟢 {{ result }}</p>
+        <p class="result safe">🟢 Legitimate</p>
+
     {% else %}
-      <p class="result warn">⚠ {{ result }}</p>
+        <p class="result warn">⚠ Invalid URL</p>
     {% endif %}
 
     {% if probability is not none %}
@@ -24,5 +27,6 @@
 
     <a href="/" class="btn">🔙 Check another</a>
   </div>
+
 </body>
 </html>
